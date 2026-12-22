@@ -16,24 +16,39 @@
   <li>Expanding my knowledge of cybersecurity</li>
 </ul>
 
+###
+
 <h2>Featured Projects</h2>
-  <h3>[Cursed Ink Society](https://github.com/nainsworth/cursed-ink-society)</h3>
-  <p>Freelance web development project for a local tattoo and piercing studio. Built with TypeScript, SvelteKit, and Tailwind CSS.</p>
+
+  <h3><a href="https://github.com/nainsworth/cursed-ink-society">Cursed Ink Society</a></h3>
+  <ul>
+  <li>Freelance web development project for a local tattoo and piercing studio. Built with TypeScript, SvelteKit, and Tailwind CSS.</li>
+  </ul>
 
   <h3>Client Booking & Business Management System</h3>
-  <p>An Airtable-based system built to automate client intake, booking management, calendar scheduling, and business tracking.</p>
-
+  <ul>
+    <li>An Airtable-based system built to automate client intake, booking management, calendar scheduling, and business tracking.</li>
+  </ul>
+ 
   <h3>Home Assistant & Homelab</h3>
-  <p>Personal home automation and infrastructure project integrating approximately 80 devices through Home Assistant on a Raspberry Pi.</p>
+  <ul>
+    <li>Personal home automation and infrastructure project integrating approximately 80 devices through Home Assistant on a Raspberry Pi.</li>
+  </ul>
 
+  ###
 
   <h2>Other Project</h2>
-  <h3>[Game Hub](https://github.com/nainsworth/game-hub)</h3>
-  <p>React and TypeScript learning project built while exploring API integration, state management, and modern frontend development.</p>
+  <h3><a href="https://github.com/nainsworth/game-hub">Game Hub</a></h3>
+  <ul>
+    <li>React and TypeScript learning project built while exploring API integration, state management, and modern frontend development.</li>
+  </ul>
   
-  <h3>[Recipe AI](https://github.com/nainsworth/recipe-ai)</h3>
-  <p>Small experimental project exploring how to integrate AI-powered features into a web application using React, TypeScript, and the Anthropic API.</p>
+  <h3><a href="https://github.com/nainsworth/recipe-ai">Recipe AI</a></h3>
+  <ul>
+  <li>Small experimental project exploring how to integrate AI-powered features into a web application using React, TypeScript, and the Anthropic API.</li>
+  </ul>
 
+  ###
 
 <h2>Languages & Technologies</h2>
 
@@ -66,6 +81,8 @@
   <img src="https://www.vectorlogo.zone/logos/hubspot/hubspot-icon.svg" height="42" alt="hubspot logo"  />
   <img src="https://www.vectorlogo.zone/logos/airtable/airtable-icon.svg" height="42" alt="airtable logo"  />
 </div>
+
+###
 
 <h3>Systems & Infrastructure</h3>
 <div>
